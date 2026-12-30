@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o minitrains_stage1.zip -d mod
+      - unzip -o *.zip -d mod
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
